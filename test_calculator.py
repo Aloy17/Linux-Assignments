@@ -10,3 +10,7 @@ def test_subtract():
 def test_invalid_type():
     with pytest.raises(TypeError):
         add("10", 5)
+
+def test_reject_boolean():
+    with pytest.raises(TypeError):
+        add(True, 1)
